@@ -1,4 +1,4 @@
-## Hi! I'm Gizmo!
+## Hi! I'm Gizmo! (or Chris)
 
 I'm a software engineer based out of Denver, focusing primarily on backend infrastructure and developer tooling at [Discord](https://discord.com/)!
 
