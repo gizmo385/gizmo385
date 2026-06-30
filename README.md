@@ -16,6 +16,7 @@ I spend a bunch of my free time working on coding project. Here are some that I'
 
 - My [development dotfiles](https://github.com/gizmo385/dotfiles) are maintained on Github. I leverage Github actions to update my tooling versions every week :D
 - A [terminal UI for Github](https://github.com/gizmo385/gh-lazy) that I use in my day-to-day for quickly checking Github
+- A [terminal UI](https://github.com/gizmo385/mux) for managing multiple Claude code sessions both locally and on multiple remote servers simultaneously.
 - A number of projects that I run in our homelab, including [a tool for monitoring our service versions](https://github.com/gizmo385/image-updates-tracker) and a tool for [categorizing and general OMPL feeds for my YouTube subscriptions](https://github.com/gizmo385/youtube-rss-manager)
 
 ### Want to connect?
